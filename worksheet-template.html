@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!--
+  WORKSHEET PAGE TEMPLATE — to add a new worksheet page:
+  1. Copy this file and rename it (e.g. word-family-at.html).
+  2. Replace every {{PLACEHOLDER}} below.
+  3. Copy the worksheet PDF into pdfs/ with the exact name used in the button link.
+  4. Make the pin image (1000x1500) into pins/ with make-pins style: title, first-page preview,
+     FREE PRINTABLE ribbon, footer "Explore AI Kids • PhonicStarKids worksheets".
+  5. Add a card for the new page on index.html (topic grid) and a row in pins-index.md.
+  6. og:image must point to the pin image so Pinterest/Facebook pull the right picture.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{TITLE}} | Free Printable Worksheet</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{TITLE}} | Free Printable Worksheet">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:image" content="https://tdwaraha.github.io/phonicstarkids-worksheets/pins/{{PIN_FILE}}">
+<meta property="og:url" content="https://tdwaraha.github.io/phonicstarkids-worksheets/{{PAGE_FILE}}">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="index.html">🌈 Explore AI Kids <span>Worksheets</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="index.html#topics">Worksheets</a>
+    <a href="index.html#apps">Our Apps</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+<!-- ADSENSE SLOT: header -->
+<main>
+  <section class="ws-hero">
+    <div class="ws-emoji">{{EMOJI}}</div>
+    <h1>{{TITLE}}</h1>
+    <p class="ws-sub">{{DESCRIPTION}}</p>
+    <a class="print-btn" href="pdfs/{{PDF_FILE}}" download>🖨️ Print / Download the Worksheet (PDF)</a>
+    <p class="pin-row"><a class="pin-btn" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Ftdwaraha.github.io%2Fphonicstarkids-worksheets%2F{{PAGE_FILE}}&media=https%3A%2F%2Ftdwaraha.github.io%2Fphonicstarkids-worksheets%2Fpins%2F{{PIN_FILE}}&description={{PIN_DESCRIPTION_URLENCODED}}" target="_blank" rel="noopener">📌 Pin it for later</a></p>
+  </section>
+  <!-- ADSENSE SLOT: in-content -->
+  <section class="card">
+    <h2>What your child practises</h2>
+    <p>{{PRACTISE_TEXT}}</p>
+  </section>
+  <section class="card">
+    <h2>How to use it (for parents)</h2>
+    <ol>
+      <li>{{STEP_1}}</li>
+      <li>{{STEP_2}}</li>
+      <li>{{STEP_3}}</li>
+    </ol>
+  </section>
+  <section class="card center">
+    <h2>Watch the lesson first 🎬</h2>
+    <p>Every worksheet pairs with a video lesson on our channel. Watch together, pause, say the words out loud — then print and practise.</p>
+    <a class="yt-btn" href="https://www.youtube.com/@Exploreai2024" target="_blank" rel="noopener">▶ Watch on Explore AI Kids (YouTube)</a>
+    <p class="topic-tag">Topic: {{TOPIC}}</p>
+  </section>
+  <!-- ADSENSE SLOT: sidebar -->
+</main>
+<footer>
+  <p>Made with 💛 for my kids — and yours. Every worksheet is free to print for home and classroom use.</p>
+  <p><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="https://www.youtube.com/@Exploreai2024">YouTube Channel</a></p>
+</footer>
+</body>
+</html>
